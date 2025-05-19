@@ -16,7 +16,9 @@ What we will need to do is to ensure that all of our repos that we would like to
      
 3. Add these Custom Instructions (as they are called in Cline-\>Settings) and save :   
    ```  
-   Before you do any work, check the memory_bank folder of the project.  If they don't exist, alert me. If they do exist, read them all to understand the project's context.  You should update the memory_bank files during any operations that would result in the need to update their content.  
+   Before you do any work, check the memory_bank folder of the project.  If they don't exist, alert me. 
+   If they do exist, read them all to understand the project's context.  
+   You should update the memory_bank files during any operations that would result in the need to update their content.  
    ```  
      
 4. It's recommended that your local directory structure starts with the media_platform code repo.  Any repo you work in should reside in the services directory under media_platform.  
