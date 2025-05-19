@@ -176,7 +176,7 @@ What we will need to do is to ensure that all of our repos that we would like to
 11.  This can only succeed with your participation and feedback.  Please let us know what is working for you and what issues you are having.  Post in the #engineering Slack channel.  
       
     
-    ### **References**     
+### References     
 
 [https://docs.cline.bot/prompting/cline-memory-bank](https://docs.cline.bot/prompting/cline-memory-bank)
 
