@@ -16,18 +16,18 @@ What we will need to do is to ensure that all of our repos that weâ€™d like
      
 3. Add these â€œCustom Instructionsâ€ (as they are called in Cline-\>Settings) and save :   
    ```  
-   *â€œBefore you do any work, check the "memory_bank" folder of the project.  If they donâ€™t exist, alert me. If they do exist, read them all to understand the projectâ€™s context.  You should update the memory_bank files during any operations that would result in the need to update their content.â€*  
-   *```*  
+   Before you do any work, check the "memory_bank" folder of the project.  If they donâ€™t exist, alert me. If they do exist, read them all to understand the projectâ€™s context.  You should update the memory_bank files during any operations that would result in the need to update their content.  
+   ```  
      
-4. Itâ€™s recommended that your local directory structure starts with the â€œmedia_platformâ€ code repo.  Any repo you work in should reside in the â€œservicesâ€ directory under â€œmedia_platformâ€.  
+4. It's recommended that your local directory structure starts with the media_platform code repo.  Any repo you work in should reside in the services directory under media_platform.  
      
-5. After checking out a new branch for this effort in your repo, you should create a folder called â€œmemory_bankâ€ under the root of your project.  This is where all of the markdown files will go that provide documentation for other engineers and context for all LLM requests that generate code for you.  
+5. After checking out a new branch for this effort in your repo, you should create a folder called memory_bank under the root of your project.  This is where all of the markdown files will go that provide documentation for other engineers and context for all LLM requests that generate code for you.  
      
-6. Create the â€œprojectbrief.mdâ€ file.  This is a general description of what this service is for and the codebase itself.  If you look at any of the Wiki pages we have in Github for our repos, the well documented ones could serve as a projectbrief file.  If there are many relevant and up to date Github Wiki entries, they should be made into their own markdown files in the memory_bank folder too.   
+6. Create the projectbrief.md file.  This is a general description of what this service is for and the codebase itself.  If you look at any of the Wiki pages we have in Github for our repos, the well documented ones could serve as a projectbrief file.  If there are many relevant and up to date Github Wiki entries, they should be made into their own markdown files in the memory_bank folder too.   
      
-7. Open your repo in your IDE.  It is worth noting that the eventual plan is to simply open the â€œmedia_platformsâ€ repo to start with each time and then make prompts to generate code for specific services from there, which would provide additional valuable context.  At some point, we envision being able to make a single request that could potentially generate code in multiple repos at once.  
+7. Open your repo in your IDE.  It is worth noting that the eventual plan is to simply open the media_platforms repo to start with each time and then make prompts to generate code for specific services from there, which would provide additional valuable context.  At some point, we envision being able to make a single request that could potentially generate code in multiple repos at once.  
      
-8. Create a â€œ.clinerulesâ€ file at the root of your project.  This will serve as the standard memory_bank initialization process. It has an additional directive to create a service_manifest.md - aimed to ensure connections between our different microservices are well understood.  Here is the â€œ.clinerulesâ€ file :
+8. Create a .clinerules file at the root of your project.  This will serve as the standard memory_bank initialization process. It has an additional directive to create a service_manifest.md - aimed to ensure connections between our different microservices are well understood.  Here is the .clinerules file :
 
    ```  
    *# Cline's Memory Bank*  
@@ -162,18 +162,19 @@ What we will need to do is to ensure that all of our repos that weâ€™d like
    *Update memory bank*  
    *```*
 
-   Should execute the contents of this â€œ.clinerulesâ€ file.  If not, you can simply enter the entire prompt manually.  
+   Should execute the contents of this .clinerules file.  If not, you can simply enter the entire prompt manually.  
      
-   Itâ€™s worth noting that you can change this initial prompt to not call itself â€œClineâ€ to suit your needs.  If youâ€™re using something other than Cline for example, this would mean that other tool may not pay attention to the existence of a â€œ.clinerulesâ€ file.   So you would need to execute this request in â€œAct Modeâ€ which will have the LLM read your projectbrief.md file and generate all other memory_bank files in the standard hierarchy.  
+   It's worth noting that you can change this initial prompt to not call itself "Cline" to suit your needs.  If you're using something other than Cline for example, this would mean that other tool may not pay attention to the existence of a .clinerules file.   So you would need to execute this request in "Act Mode" which will have the LLM read your projectbrief.md file and generate all other memory_bank files in the standard hierarchy.  
      
-9. At this point, you should be ready to issue your first request to generate a feature in your repo. If using Cline, it is recommended to use â€œPlan Modeâ€ first to better understand the actions that will be taken and if youâ€™re ok with them, simply toggle to â€œAct Modeâ€ and code changes will be made.  Be sure to test locally and commit often after each set of code changes.  
+9. At this point, you should be ready to issue your first request to generate a feature in your repo. If using Cline, it is recommended to use "Plan Mode" first to better understand the actions that will be taken and if you're ok with them, simply toggle to "Act Mode" and code changes will be made.  Be sure to test locally and commit often after each set of code changes.  
      
-10.  If you donâ€™t get the results youâ€™re looking for, resist the urge to manually make code changes yourself and/or to engage in a cycle of prompting the LLM with error messages.  If you find yourself doing this for more than a few tries, itâ€™s likely best to start from the point where you had it make any code changes and then update your context documentation markdown files in the memory_bank directory.  There are recent examples of this exact scenario happening and being remedied by starting over, giving additional context and getting the desired results with the exact same prompt.  
+10.  If you don't get the results you're looking for, resist the urge to manually make code changes yourself and/or to engage in a cycle of prompting the LLM with error messages.  If you find yourself doing this for more than a few tries, it's likely best to start from the point where you had it make any code changes and then update your context documentation markdown files in the memory_bank directory.  There are recent examples of this exact scenario happening and being remedied by starting over, giving additional context and getting the desired results with the exact same prompt.  
       
 11.  This can only succeed with your participation and feedback.  Please let us know what is working for you and what issues you are having.  Post in the #engineering Slack channel.  
       
     
+    ### **References**     
 
-    ### **References**     [https://docs.cline.bot/prompting/cline-memory-bank](https://docs.cline.bot/prompting/cline-memory-bank)
+[https://docs.cline.bot/prompting/cline-memory-bank](https://docs.cline.bot/prompting/cline-memory-bank)
 
     
