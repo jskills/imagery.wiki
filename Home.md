@@ -6,7 +6,7 @@ We have determined that there are two critical factors to getting effective and 
      
 2. Context matters even more.  Imagine having a brand new engineer join your team and expecting them to write a new feature on day one.  You would need to ensure they knew as much as possible about : our business models, our platform architecture, the code repo youâ€™re asking them to work and other related repos this service connects to.  In embracing the â€œmemory bankâ€ approach prescribed by Cline, we can quickly achieve providing all of that context.  The dual benefit of this approach is that all memory bank files are structured documentation in markdown format, which is both beneficial to humans and agentic processes that need to understand the code repo.  Another benefit is that weâ€™re effectively moving the documentation of the code into the repo itself, rather than just living in a wiki only accessible via Github.
 
-What we will need to do is to ensure that all of our repos that weâ€™d like to use AI assistance for coding on have a comprehensive set of documents 
+What we will need to do is to ensure that all of our repos that we would like to use AI assistance for coding on have a comprehensive set of documents 
 
 ### **Steps to take**
 
@@ -14,9 +14,9 @@ What we will need to do is to ensure that all of our repos that weâ€™d like
      
 2. Configure your IDE to use Claude Sonnet 3.7 via AWS Bedrock (using the profile you created in step 1)  
      
-3. Add these â€œCustom Instructionsâ€ (as they are called in Cline-\>Settings) and save :   
+3. Add these Custom Instructions (as they are called in Cline-\>Settings) and save :   
    ```  
-   Before you do any work, check the "memory_bank" folder of the project.  If they donâ€™t exist, alert me. If they do exist, read them all to understand the projectâ€™s context.  You should update the memory_bank files during any operations that would result in the need to update their content.  
+   Before you do any work, check the memory_bank folder of the project.  If they don't exist, alert me. If they do exist, read them all to understand the project's context.  You should update the memory_bank files during any operations that would result in the need to update their content.  
    ```  
      
 4. It's recommended that your local directory structure starts with the media_platform code repo.  Any repo you work in should reside in the services directory under media_platform.  
