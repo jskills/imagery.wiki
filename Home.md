@@ -161,7 +161,7 @@ What we will need to do is to ensure that all of our repos that we would like to
    Giving the prompt :   
      
    ```  
-   *Update memory bank*  
+   Update memory bank  
    ```
 
    Should execute the contents of this .clinerules file.  If not, you can simply enter the entire prompt manually.  
