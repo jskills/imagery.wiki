@@ -152,20 +152,20 @@ What we will need to do is to ensure that all of our repos that we would like to
      
        *Start --\> Process*  
      
-   *Note: When triggered by **update memory bank**, I MUST review every memory bank file, even if some don't require updates. Focus particularly on activeContext.md and progress.md as they track current state.*  
+   *Note: When triggered by **update memory bank**, I MUST read the .clinerules file and then review every memory bank file, even if some don't require updates. Focus particularly on activeContext.md and progress.md as they track current state.*  
      
      
    *REMEMBER: After every memory reset, I begin completely fresh. The Memory Bank is my only link to previous work. It must be maintained with precision and clarity, as my effectiveness depends entirely on its accuracy*.  
-   *```*  
+   ``` 
      
    Giving the prompt :   
      
-   *```*  
+   ```  
    *Update memory bank*  
-   *```*
+   ```
 
    Should execute the contents of this .clinerules file.  If not, you can simply enter the entire prompt manually.  
-   ```
+  
   
    It's worth noting that you can change this initial prompt to not call itself "Cline" to suit your needs.  If you're using something other than Cline for example, this would mean that other tool may not pay attention to the existence of a .clinerules file.   So you would need to execute this request in "Act Mode" which will have the LLM read your projectbrief.md file and generate all other memory_bank files in the standard hierarchy.  
      
