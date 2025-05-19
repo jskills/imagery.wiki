@@ -165,7 +165,8 @@ What we will need to do is to ensure that all of our repos that we would like to
    *```*
 
    Should execute the contents of this .clinerules file.  If not, you can simply enter the entire prompt manually.  
-     
+   ```
+  
    It's worth noting that you can change this initial prompt to not call itself "Cline" to suit your needs.  If you're using something other than Cline for example, this would mean that other tool may not pay attention to the existence of a .clinerules file.   So you would need to execute this request in "Act Mode" which will have the LLM read your projectbrief.md file and generate all other memory_bank files in the standard hierarchy.  
      
 9. At this point, you should be ready to issue your first request to generate a feature in your repo. If using Cline, it is recommended to use "Plan Mode" first to better understand the actions that will be taken and if you're ok with them, simply toggle to "Act Mode" and code changes will be made.  Be sure to test locally and commit often after each set of code changes.  
